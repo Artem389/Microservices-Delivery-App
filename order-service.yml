@@ -3,9 +3,12 @@ server:
 
 spring:
   datasource:
-    url: jdbc:postgresql://localhost:5432/zakazi_pr9
-    username: postgres
-    password: postgres
+      url: jdbc:postgresql://dpg-d3r41a6mcj7s73bkddr0-a:5432/zakazi_pr9
+      username: dostavka_db_user
+      password: L3meA2eNM1gt1SwqUEhBXH1XAWg9Zoly
+    # url: jdbc:postgresql://localhost:5432/zakazi_pr9
+    # username: postgres
+    # password: postgres
   jpa:
     hibernate:
       ddl-auto: update 
